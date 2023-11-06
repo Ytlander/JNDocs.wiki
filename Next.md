@@ -1,5 +1,5 @@
 ### Next ämnesområden:
 
 - [Next Fundamentals]
-- [React]
+- [[React]]
 - [JavaScript / TypeScript]
