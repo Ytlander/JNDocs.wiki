@@ -1,0 +1,3 @@
+En applikation för att lära sig geografi och olika länder. Detta genom att själv skapa innehållet i applikationen. Applikationen i sig är en världskarta men det finns ingen information om någon av länderna. När du klickar på ett land får du upp landets namn och en silhuett av kartan men inget mer. Därefter får du själv gå ut på nätet, hitta bilder och fakta om landet. Detta skriver du ner i ett särskilt formulär med plats för bilder och text. Dessa bilder skapar sedan ett kollage som läggs över landets kartsilhuett och när du klickar på en bild får du upp den informationstext du själv skrivit kopplad till bilden.
+
+Känns som en ganska avancerad applikation, men kanske en rolig utmaning?
