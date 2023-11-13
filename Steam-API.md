@@ -6,3 +6,5 @@ För att se dokumentation över alla interfaces gå till http://api.steampowered
 Localhost funkar bra som domännamn
 
 För att komma åt spelnamn måste include_appinfo läggas till i API anropet. Detta är en bool och behöver därför har värde 1 för att vara aktiverad.
+
+Väldigt smidigt att surfa till API anropet för att kunna titta på JSON objektet som returneras och förstå strukturen.
