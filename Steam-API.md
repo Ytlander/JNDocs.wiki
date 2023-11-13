@@ -2,4 +2,7 @@
 
 ## Vecka 1
 För att se dokumentation över alla interfaces gå till http://api.steampowered.com/ISteamWebAPIUtil/GetSupportedAPIList/v0001/?key=<your key here>
+
 Localhost funkar bra som domännamn
+
+För att komma åt spelnamn måste include_appinfo läggas till i API anropet. Detta är en bool och behöver därför har värde 1 för att vara aktiverad.
