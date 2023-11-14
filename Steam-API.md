@@ -12,6 +12,7 @@ Väldigt smidigt att surfa till API anropet för att kunna titta på JSON objekt
 Hittar inte anrop i Steam API för hur långa spelen är eller vilken score de har. Hittade följande anrop för att komma åt reviews
 https://store.steampowered.com/appreviews/${appid}?json=1
 
+
 ## Niklas anteckningar från Jacobs presentation 2023-11-14
 
 ### Documentation
